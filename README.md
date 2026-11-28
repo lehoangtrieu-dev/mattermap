@@ -2,8 +2,10 @@
 
 # ![MatterMap](assets/banner.webp)
 
+<br>
+
 **A live, adaptive travel itinerary planner.**  
-_Ranked Top 50 at AI Riser Vietnam 2026: #BuildwithGoogleAI_
+_Ranked Top 50 at AI Riser Vietnam 2026: `#BuildwithGoogleAI`_
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-2563eb?style=flat-square&logo=googlechrome&logoColor=white)](https://mattermap.ai.studio)
 [![Gemini](https://img.shields.io/badge/Gemini-20232a?style=flat-square&logo=googlegemini&logoColor=8E75B2)](https://ai.google.dev/)
@@ -13,11 +15,13 @@ _Ranked Top 50 at AI Riser Vietnam 2026: #BuildwithGoogleAI_
 [![MapLibre GL](https://img.shields.io/badge/MapLibre_GL-20232a?style=flat-square&logo=maplibre&logoColor=white)](https://maplibre.org/)
 [![Firebase](https://img.shields.io/badge/Firebase-20232a?style=flat-square&logo=firebase&logoColor=FFCA28)](https://firebase.google.com/)
 
-> Most travel planners generate a schedule and stop there. MatterMap adapts as your trip actually unfolds.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Mona+Sans&duration=2500&pause=5000&delay=500&color=FFFFFF80&background=0D111780&center=true&width=600&lines=Most+travel+planners+generate+a+schedule+and+stop+there.;MatterMap+adapts+as+your+trip+actually+unfolds.)](https://git.io/typing-svg)
+
+---
 
 </div>
 
----
+<br>
 
 ## 🚩 The Problem
 
@@ -34,12 +38,12 @@ MatterMap eliminates the need to stop and re-prompt. Instead of making you manua
 - 🗣️ **Voice Control:** Tell the app what you want to change, and the itinerary updates immediately.
 - ✨ **The Essentials:** Multi-day planning, an interactive map view, saved accounts, and more!
 
----
+<br>
 
 ## 🛠️ Tech Stack
 
 | Component / Role                         | Technology                            |
-| :--------------------------------------- | :------------------------------------ |
+| :--- | :--- |
 | **Reasoning, Scheduling & Voice**        | Google Gemini                         |
 | **Wait-Time Vision Analysis**            | Gemini Vision                         |
 | **Map Rendering**                        | MapLibre GL JS + OpenStreetMap tiles  |
@@ -49,7 +53,7 @@ MatterMap eliminates the need to stop and re-prompt. Instead of making you manua
 | **Auth & Saved Itineraries**             | Firebase Auth & Firestore             |
 | **Server & Deployment**                  | Express, Google AI Studio             |
 
----
+<br>
 
 ## 🏁 Getting Started
 
@@ -99,7 +103,7 @@ MatterMap eliminates the need to stop and re-prompt. Instead of making you manua
 
 5. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
----
+<br>
 
 ## 🚀 Roadmap
 
@@ -110,7 +114,7 @@ MatterMap eliminates the need to stop and re-prompt. Instead of making you manua
 - [ ] Adding a freemium tier (free planning, premium live re-planning).
 - [ ] Smart checklist of what to bring, based on your itinerary and weather forecast.
 
----
+<br>
 
 ## 🏆 Awards & Recognition
 
@@ -119,17 +123,19 @@ MatterMap was born at the **AI Riser Vietnam Hands-On Workshop** and further dev
 - 🥇 **1st Place** — _Lotus Hack (AI Riser Vietnam Hands-On Workshop)_
 - 🏅 **Top 50** — _AI Riser Vietnam 2026: #BuildwithGoogleAI_
 
+<br>
+
 <div align="center">
-  <img src="https://i.ibb.co/6cntWcyW/certificate.png" alt="AI Riser Vietnam 2026 - Top 50 Certificate" width="650" style="border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.15);" />
+  <img src="https://i.ibb.co/6cntWcyW/certificate.png" alt="AI Riser Vietnam 2026 - Top 50 Certificate" width="650" />
 </div>
 
----
+<br>
 
 ## 👥 The Team
 
 MatterMap was created and built by **Troy (me), Ben, Bill and Tele**
 
----
+<br>
 
 ## 📄 License
 
